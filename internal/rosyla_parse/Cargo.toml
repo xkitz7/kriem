@@ -1,0 +1,11 @@
+[package]
+name = "rosyla_parse"
+version = "0.1.0"
+edition = "2024"
+
+[build-dependencies]
+lalrpop = "0.22"
+
+[dependencies]
+rosyla_lex = { path = "../rosyla_lex" }
+lalrpop-util = { version = "0.22", features = ["lexer"] }

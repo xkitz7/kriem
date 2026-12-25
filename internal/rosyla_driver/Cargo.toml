@@ -1,0 +1,11 @@
+[package]
+name = "rosyla_driver"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+salsa = "0.29.0"
+rosyla_lex = { path = "../rosyla_lex" }
+rosyla_parse = { path = "../rosyla_parse" }
+rosyla_lower = { path = "../rosyla_lower" }

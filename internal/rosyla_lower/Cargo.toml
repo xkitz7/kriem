@@ -1,0 +1,7 @@
+[package]
+name = "rosyla_lower"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rosyla_parse = { path = "../rosyla_parse" }

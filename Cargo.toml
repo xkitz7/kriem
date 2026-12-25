@@ -1,0 +1,11 @@
+[workspace]
+members = ["internal/rosyla_driver", "internal/rosyla_lex", "internal/rosyla_parse", "internal/rosyla_lower", "internal/kriemrt", "internal/kriem_lldb"]
+resolver = "3"
+
+[package]
+name = "rosyla"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rosyla_driver = { path = "internal/rosyla_driver" }
